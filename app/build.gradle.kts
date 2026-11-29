@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.hilt.android)
 }
 
 android {
@@ -20,9 +22,20 @@ android {
     }
 
     buildTypes {
+        // R8 OFF baseline. Signed with the debug key so it can be installed for testing.
         release {
+            signingConfig = signingConfigs.getByName("debug")
             optimization {
                 enable = false
+            }
+        }
+        // R8 ON (minify + resource shrinking), same as a client with shrinking enabled.
+        create("releaseR8") {
+            initWith(getByName("release"))
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+            optimization {
+                enable = true
             }
         }
     }
@@ -51,4 +64,7 @@ dependencies {
     androidTestImplementation(libs.androidx.junit)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+    implementation(libs.digified.ekyc)
+    implementation(libs.hilt.android)
+    ksp(libs.hilt.compiler)
 }
