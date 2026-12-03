@@ -8,7 +8,7 @@ lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
 kotlin = "2.2.10"
 composeBom = "2026.02.01"
-digified = "0.0.43-test"
+digified = "0.0.45"
 # Runtime + compiler must match the Digified SDK (built with Hilt 2.57.1) so the
 # SDK's precompiled @AndroidEntryPoint classes find the right Hilt runtime methods.
 hilt = "2.57.1"
