@@ -8,7 +8,7 @@ lifecycleRuntimeKtx = "2.11.0"
 activityCompose = "1.13.0"
 kotlin = "2.2.10"
 composeBom = "2026.02.01"
-digifiedEkyc = "0.0.42"
+digified = "0.0.43-test"
 # Runtime + compiler must match the Digified SDK (built with Hilt 2.57.1) so the
 # SDK's precompiled @AndroidEntryPoint classes find the right Hilt runtime methods.
 hilt = "2.57.1"
@@ -32,7 +32,8 @@ androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "u
 androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
 androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
-digified-ekyc = { group = "io.digified", name = "digified-ekyc", version.ref = "digifiedEkyc" }
+digified-ekyc = { group = "io.digified", name = "digified-ekyc", version.ref = "digified" }
+digified-econtract = { group = "io.digified", name = "digified-econtract", version.ref = "digified" }
 hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
 hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
 

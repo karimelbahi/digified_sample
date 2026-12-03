@@ -65,6 +65,7 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
     implementation(libs.digified.ekyc)
+    implementation(libs.digified.econtract)
     implementation(libs.hilt.android)
     ksp(libs.hilt.compiler)
 }

@@ -20,6 +20,7 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
         maven { url = uri("https://jitpack.io") }
+        maven { url = uri("https://git.digified.io/api/v4/projects/224/packages/maven") }
         maven { url = uri("https://europe-west3-maven.pkg.dev/talsec-artifact-repository/freerasp") }
     }
 }

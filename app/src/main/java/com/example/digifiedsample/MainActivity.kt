@@ -26,6 +26,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import com.example.digifiedsample.ui.theme.DigifiedSampleTheme
+import io.digified.mobile.android.sdk.data.CaptureMode
 import io.digified.mobile.android.sdk.ekyc.DigifiedEKYCManager
 
 /**
@@ -133,8 +134,8 @@ private fun launchDigified(
         context = activity,
         baseUrl = baseUrl.trim(),
         apiKey = apiKey.trim(),
-        enableOnDeviceImageQuality = false,
         isFaceMatchRequired = true,
+        captureMode = CaptureMode.Auto,
         shouldDownloadImages = true,
         phoneNumber = "01148204886",
         onTerminated = { reason ->
